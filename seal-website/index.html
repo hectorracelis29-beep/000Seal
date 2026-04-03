@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seal Facts - 100 Amazing Facts 🦭</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="animated-header">
+        <div class="header-waves">
+            <div class="wave wave1"></div>
+            <div class="wave wave2"></div>
+            <div class="wave wave3"></div>
+        </div>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo bounce">🦭 Seal Facts</h1>
+                <ul class="nav-menu">
+                    <li><a href="#facts" class="nav-link">Facts</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="header-seals">
+            <div class="floating-seal">🦭</div>
+            <div class="floating-seal delay1">🦭</div>
+            <div class="floating-seal delay2">🦭</div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>100 Amazing Seal Facts</h2>
+            <p>Discover fascinating facts about seals - the playful marine mammals of our oceans. Search, browse, or get random facts!</p>
+            <button class="cta-button">Start Exploring</button>
+        </div>
+    </section>
+
+    <section id="facts" class="facts">
+        <h2>🦭 100 Amazing Seal Facts</h2>
+        <div id="facts-container" class="facts-grid">
+            <!-- Facts dynamically loaded here -->
+        </div>
+        <div class="facts-controls">
+            <input type="text" id="search-input" placeholder="🔍 Search 100+ seal facts..." oninput="searchFacts()">
+            <button onclick="randomFact()" class="random-btn">🎲 Random Fact</button>
+        </div>
+        <div id="pagination" class="pagination">
+            <!-- Pagination controls -->
+        </div>
+        <div style="text-align: center; margin-top: 2rem; color: #666;">
+            <p>Total facts: <span id="fact-count">100</span> | Showing <span id="current-count">8</span></p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Seal Facts - 100 Facts Edition. Made with ❤️ for seal lovers. | <a href="#facts">Back to Facts</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
