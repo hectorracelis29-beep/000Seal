@@ -138,12 +138,7 @@ function nextPage() {
     }
 }
 
-function randomFact() {
-    const randomIndex = Math.floor(Math.random() * sealFacts.length);
-    currentFacts = [sealFacts[randomIndex]];
-    currentPage = 1;
-    renderFacts();
-}
+function randomFact() {\n    const randomIndex = Math.floor(Math.random() * sealFacts.length);\n    currentFacts = [sealFacts[randomIndex]];\n    currentPage = 1;\n    renderFacts();\n    // Kawaii confetti effect 💖\n    createConfetti();\n}
 
 function searchFacts() {
     const query = document.getElementById('search-input').value.toLowerCase();
@@ -188,8 +183,5 @@ document.querySelectorAll('section').forEach(section => {
     observer.observe(section);
 });
 
-// Initial render
-document.addEventListener('DOMContentLoaded', () => {
-    renderFacts();
-});
+// Kawaii confetti function 🌸\nfunction createConfetti() {\n    for (let i = 0; i < 50; i++) {\n        const confetti = document.createElement('div');\n        confetti.innerHTML = ['💕','🦭','⭐','🌸','🎀','✨'][Math.floor(Math.random()*6)];\n        confetti.style.position = 'fixed';\n        confetti.style.left = Math.random() * 100 + '%';\n        confetti.style.top = '-10%';\n        confetti.style.fontSize = (Math.random() * 1 + 0.5) + 'rem';\n        confetti.style.pointerEvents = 'none';\n        confetti.style.zIndex = '9999';\n        confetti.style.animation = `confettiFall ${Math.random() * 3 + 2}s linear forwards`;\n        document.body.appendChild(confetti);\n        setTimeout(() => confetti.remove(), 5000);\n    }\n}\n\nconst confettiStyles = `@keyframes confettiFall {\n    to {\n        transform: translateY(100vh) rotate(720deg);\n        opacity: 0;\n    }\n}`;\nif (!document.querySelector('#confetti-style')) {\n    const style = document.createElement('style');\n    style.id = 'confetti-style';\n    style.textContent = confettiStyles;\n    document.head.appendChild(style);\n}\n\n// Initial render\ndocument.addEventListener('DOMContentLoaded', () => {\n    renderFacts();\n});
 
